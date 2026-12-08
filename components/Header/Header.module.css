@@ -1,0 +1,49 @@
+.header {
+  position: relative;
+  /* width: 1440px; 456*/
+  min-width: 456px;
+
+  padding: 24px 0;
+  height: 72px;
+  background: var(--inputs);
+
+  border-bottom: 1px solid var(--badges);
+}
+
+.container {
+  display: flex;
+  align-items: center;
+  /* flex-direction: row; */
+}
+
+.headerLogo {
+  width: auto;
+}
+
+.headerNav {
+  display: flex;
+  justify-content: center;
+  gap: 32px;
+  width: 100%;
+  margin: 0 200px;
+}
+
+.logoLink {
+}
+
+.logoIcon {
+  width: 136px;
+  height: 16px;
+  position: absolute;
+}
+
+.navLink {
+  font-weight: 500;
+  text-align: center;
+  /* color: var(--main); */
+}
+.navLink:hover,
+.navLink:focus,
+.navLink.active {
+  color: var(--button-hover);
+}

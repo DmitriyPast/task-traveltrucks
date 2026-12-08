@@ -1,0 +1,102 @@
+.filters {
+  width: 360px;
+}
+
+.locationContainer {
+  margin-bottom: 40px;
+}
+
+.locLabel {
+  color: var(--gray);
+  margin-bottom: 8px;
+}
+
+.filtersLabel {
+  /* font-family: var(--font-family); */
+  font-weight: 500;
+  /* font-size: 16px; */
+
+  /* line-height: 24px; */
+  /* line-height: 1.5; */
+  color: var(--text);
+
+  /* margin-bottom: 32px; */
+  /* margin-top: 32px; */
+}
+
+.inputContainer {
+  display: flex;
+  align-items: center;
+  /* justify-content: flex-start; */
+  /* flex-direction: row; */
+  /* gap: 8px; */
+
+  border-radius: 12px;
+  /* padding: 18px 218px 18px 20px; */
+  width: 360px;
+  /* height: 56px; */
+}
+
+.locInput {
+  padding: 0;
+  padding-left: 2px;
+}
+
+.mapSvg {
+  margin-right: 8px;
+}
+
+.filterCateg {
+  margin-top: 32px;
+}
+
+.fItemList {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+
+  padding-top: 25px;
+  border-top: 1px solid var(--gray-light);
+  /* margin-bottom: 32px; */
+}
+
+.fOptionName {
+  margin-bottom: 24px;
+}
+
+.filterItem {
+}
+
+.fItemInput {
+}
+
+.fItemLabel {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  flex-wrap: wrap;
+  /* gap: 8px; */
+
+  border-radius: 12px;
+  /* padding: 16px 40px; */
+  padding: 4px 16px;
+  width: 112px;
+  height: 96px;
+}
+
+.fItemText {
+  display: block;
+  text-align: center;
+
+  letter-spacing: -0.01em;
+  margin-top: 12px;
+}
+
+.fItemInput:checked + .fItemLabel {
+  border: 1px solid var(--button);
+}
+
+.searchBtn {
+  margin-top: 40px;
+}
