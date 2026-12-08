@@ -1,4 +1,11 @@
-export default function CampersList() {
+"use client";
+import css from "./CampersList.module.css";
+
+type CampersListProps = {
+  campers: [];
+};
+
+export default function CampersList({}: CampersListProps) {
   return (
     <div className="campersList">
       {/* List */}
