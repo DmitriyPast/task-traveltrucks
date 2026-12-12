@@ -20,8 +20,8 @@ export default function SearchFilters() {
         <div className={css.locationContainer}>
           <p className={css.locLabel}>Location</p>
           <div className={`input ${css.inputContainer}`}>
-            <svg height={20} width={20} className={css.mapSvg}>
-              <use href="/sprite.svg#location"></use>
+            <svg className={css.mapSvg}>
+              <use height={20} width={20} href="/sprite.svg#location"></use>
             </svg>
             <input
               id="location"
